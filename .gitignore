@@ -1,0 +1,25 @@
+# generated outputs
+out/
+*.mp4
+*.mov
+!assets/clips/*.mp4
+
+# songs / audio the user supplies (not part of the repository)
+assets/song.*
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wav
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
